@@ -521,25 +521,28 @@
     </div>
 
     <script>
-        // Scroll reveal animations
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, { threshold: 0.12 });
+		const inquiryForm = document.querySelector('form');
 
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        // Inquiry Form submission
-        document.getElementById('inquiryForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const successBox = document.getElementById('formSuccess');
-            successBox.classList.remove('hidden');
-            this.reset();
-            successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        });
+		if (inquiryForm) {
+  		  inquiryForm.addEventListener('submit', function (e) {
+			e.preventDefault();
+			  
+			const name = inquiryForm.querySelector('input[type="text"]')?.value.trim() || '';
+			const phone = inquiryForm.querySelector('input[type="tel"]')?.value.trim() || '';
+			const pillar = inquiryForm.querySelector('select')?.value || '';
+			const details = inquiryForm.querySelector('textarea')?.value.trim() || '';
+			
+			const message =
+				`Hello Visvanathan N,\n\n` +
+				`New inquiry from Natesan Consultancy website:\n` +
+				`*Name:* ${name}\n` +
+				`*Phone:* ${phone}\n` +
+				`*Advisory Pillar:* ${pillar}\n` +
+				`*Details:* ${details}`;
+			  const whatsappUrl = `https://wa.me/918072381562?text=${encodeURIComponent(message)}`;
+			  window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+  });
+}
     </script>
 </body>
 </html>
