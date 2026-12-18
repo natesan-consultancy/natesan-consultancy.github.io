@@ -9,7 +9,7 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Playfair Display (Luxury Serif) & Plus Jakarta Sans (Crisp Sans) -->
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -49,14 +49,12 @@
             overflow-x: hidden;
         }
 
-        /* Subtle Hero Champagne Gold Radial Glow */
         .hero-luxe {
             background: radial-gradient(circle at 78% 22%, rgba(200, 164, 93, 0.14) 0%, rgba(10, 17, 31, 0) 48%),
                         radial-gradient(circle at 12% 88%, rgba(200, 164, 93, 0.08) 0%, rgba(10, 17, 31, 0) 42%),
                         linear-gradient(160deg, #0A111F 0%, #0F172A 100%);
         }
 
-        /* Brushed Gold Button Gradient */
         .btn-gold {
             background: linear-gradient(135deg, #E2C78A 0%, #C8A45D 55%, #B59148 100%);
             color: #0A111F;
@@ -68,7 +66,6 @@
             box-shadow: 0 10px 28px -8px rgba(200, 164, 93, 0.45);
         }
 
-        /* Editorial Service Card Corner Accent */
         .service-card {
             position: relative;
             transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
@@ -92,7 +89,6 @@
             width: 100%;
         }
 
-        /* Minimalist Bottom-Border Form Inputs */
         .input-luxe {
             background: transparent;
             border: 0;
@@ -108,7 +104,6 @@
             color: rgba(203, 213, 225, 0.45);
         }
 
-        /* Scroll Reveal Animation */
         .reveal {
             opacity: 0;
             transform: translateY(22px);
@@ -157,15 +152,12 @@
                                     <stop offset="100%" stop-color="#A3823E"/>
                                 </linearGradient>
                             </defs>
-                            <!-- Outer & Inner Architectural Frame -->
                             <rect x="3" y="3" width="58" height="58" stroke="url(#goldCrest)" stroke-width="1.5" fill="#0F172A"/>
                             <rect x="7" y="7" width="50" height="50" stroke="url(#goldCrest)" stroke-width="0.6" stroke-opacity="0.55"/>
-                            <!-- Corner Diamonds -->
                             <circle cx="7" cy="7" r="1.2" fill="#E2C78A"/>
                             <circle cx="57" cy="7" r="1.2" fill="#E2C78A"/>
                             <circle cx="7" cy="57" r="1.2" fill="#E2C78A"/>
                             <circle cx="57" cy="57" r="1.2" fill="#E2C78A"/>
-                            <!-- Interlocking Serif NV -->
                             <text x="14" y="42" font-family="'Playfair Display', Georgia, serif" font-weight="600" font-size="28" fill="url(#goldCrest)" letter-spacing="-2">N</text>
                             <text x="31" y="44" font-family="'Playfair Display', Georgia, serif" font-weight="500" font-style="italic" font-size="28" fill="#FBF9F5" fill-opacity="0.95">V</text>
                         </svg>
@@ -196,15 +188,13 @@
         </div>
     </header>
 
-    <!-- Commanding Hero Section -->
+    <!-- Hero Section -->
     <section class="hero-luxe text-ivory relative overflow-hidden">
-        <!-- Delicate Geometric Gold Line Accent -->
         <div class="hidden lg:block absolute top-0 right-16 w-px h-full bg-gradient-to-b from-transparent via-gold/25 to-transparent pointer-events-none"></div>
         <div class="hidden lg:block absolute bottom-20 right-0 w-96 h-px bg-gradient-to-l from-gold/30 to-transparent pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 relative z-10">
             <div class="max-w-3xl">
-                <!-- Eyebrow Tracked Label -->
                 <div class="inline-flex items-center gap-3 mb-7">
                     <span class="w-8 h-px bg-gold"></span>
                     <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.26em] text-gold-light">
@@ -212,35 +202,30 @@
                     </span>
                 </div>
 
-                <!-- Bold Serif Name -->
                 <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.25rem] font-semibold tracking-tight leading-[1.08] text-ivory">
                     Visvanathan N
                 </h1>
 
-                <!-- Qualifications & Former Role -->
                 <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-base text-gold-light/95 font-medium">
                     <span>B.Com., ICMA (INTER)</span>
                     <span class="text-gold/50">&bull;</span>
                     <span>Sr. Accounts Officer (Retd), BHEL, Ranipet</span>
                 </div>
 
-                <!-- Practice Title -->
                 <h2 class="mt-6 text-xl sm:text-2xl font-serif italic text-slate-200">
                     Natesan Consultancy
                 </h2>
 
-                <!-- Concise Value Proposition -->
                 <p class="mt-6 text-slate-300/90 text-base sm:text-lg leading-relaxed max-w-2xl">
-                    Decades of public-sector accounts leadership offering trusted, personalized assistance in <strong class="text-ivory font-medium">EPF</strong>, <strong class="text-ivory font-medium">ESI</strong>, and <strong class="text-ivory font-medium">Capital Market Investments</strong> (Authorized Person, StockHolding Services Limited, Mumbai) &mdash; directly via Phone and WhatsApp.
+                    Decades of public-sector accounts leadership offering trusted, personalized assistance in <strong class="text-ivory font-medium">EPF</strong>, <strong class="text-ivory font-medium">ESI</strong>, and <strong class="text-ivory font-medium">Capital Market Investments</strong> (Authorized Person of StockHolding Services Limited, Mumbai) &mdash; directly via Phone and WhatsApp.
                 </p>
 
-                <!-- Primary & Secondary Luxury CTAs -->
                 <div class="mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                     <a href="tel:+918072381562" class="btn-gold inline-flex items-center justify-center gap-3 px-8 py-4 rounded-sm text-xs font-bold uppercase tracking-[0.18em]">
                         <i class="fa-solid fa-phone"></i>
                         <span>Call Now &mdash; 8072381562</span>
                     </a>
-                    <a href="https://wa.me/918072381562?text=Hello%20Sir%2C%20I%20would%20like%20to%20schedule%20a%20private%20consultation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-sm border border-gold/60 text-ivory hover:bg-gold/10 hover:border-gold-light transition text-xs font-semibold uppercase tracking-[0.18em]">
+                    <a href="https://wa.me/918072381562?text=Hello%20Sir%2C%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-sm border border-gold/60 text-ivory hover:bg-gold/10 hover:border-gold-light transition text-xs font-semibold uppercase tracking-[0.18em]">
                         <i class="fa-brands fa-whatsapp text-base text-gold-light"></i>
                         <span>WhatsApp Advisory</span>
                     </a>
@@ -249,11 +234,10 @@
         </div>
     </section>
 
-    <!-- Distinguished Executive Profile / Credentials Band -->
+    <!-- Credentials Band -->
     <section id="profile" class="bg-ivory border-b border-gold/25">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
             <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gold/30 reveal">
-                <!-- Pillar 1 -->
                 <div class="py-7 md:py-2 md:pr-10">
                     <div class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold-dark mb-2">Institutional Heritage</div>
                     <h3 class="font-serif text-2xl font-semibold text-obsidian">Former Sr. Accounts Officer</h3>
@@ -262,7 +246,6 @@
                     </p>
                 </div>
 
-                <!-- Pillar 2 -->
                 <div class="py-7 md:py-2 md:px-10">
                     <div class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold-dark mb-2">Authorized Affiliation</div>
                     <h3 class="font-serif text-2xl font-semibold text-obsidian">StockHolding Services Ltd.</h3>
@@ -271,7 +254,6 @@
                     </p>
                 </div>
 
-                <!-- Pillar 3 -->
                 <div class="py-7 md:py-2 md:pl-10">
                     <div class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold-dark mb-2">Remote &amp; Direct</div>
                     <h3 class="font-serif text-2xl font-semibold text-obsidian">Call &amp; WhatsApp Access</h3>
@@ -283,7 +265,7 @@
         </div>
     </section>
 
-    <!-- Core Services Showcase (Warm Ivory, 3 Dedicated Pillars) -->
+    <!-- Core Services Showcase -->
     <section id="services" class="bg-ivory py-20 sm:py-28">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-2xl mb-16 reveal">
@@ -292,10 +274,10 @@
                     <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-gold-dark">Core Services</span>
                 </div>
                 <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-obsidian leading-tight">
-                    Advisory &amp; Assistance
+                    EPF, ESI &amp; Capital Markets
                 </h2>
                 <p class="mt-4 text-charcoal text-base sm:text-lg leading-relaxed">
-                    Comprehensive, end-to-end support across statutory benefits and personal investments for employers, employees, and families.
+                    Comprehensive, end-to-end assistance across statutory benefits and personal investments for employers, employees, and families.
                 </p>
             </div>
 
@@ -373,13 +355,13 @@
         </div>
     </section>
 
-    <!-- Direct Consultation Split Section (Deep Navy, Call & WhatsApp Only) -->
+    <!-- Direct Consultation Split Section -->
     <section id="contact" class="bg-obsidian text-ivory py-20 sm:py-28 border-t border-gold/25 relative overflow-hidden">
         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[48rem] h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid lg:grid-cols-12 gap-14 lg:gap-16 items-start">
-                <!-- Left: Direct Contact Channels (No Office Address) -->
+                <!-- Left: Direct Contact Channels -->
                 <div class="lg:col-span-5 reveal">
                     <div class="inline-flex items-center gap-3 mb-4">
                         <span class="w-8 h-px bg-gold"></span>
@@ -393,7 +375,6 @@
                     </p>
 
                     <div class="mt-10 space-y-7 border-t border-gold/20 pt-8">
-                        <!-- Mobile Number -->
                         <div class="flex items-start gap-4">
                             <i class="fa-solid fa-phone text-gold mt-1"></i>
                             <div>
@@ -404,7 +385,6 @@
                             </div>
                         </div>
 
-                        <!-- Email -->
                         <div class="flex items-start gap-4">
                             <i class="fa-regular fa-envelope text-gold mt-1"></i>
                             <div>
@@ -415,7 +395,6 @@
                             </div>
                         </div>
 
-                        <!-- Consultation Mode -->
                         <div class="flex items-start gap-4">
                             <i class="fa-solid fa-headset text-gold mt-1"></i>
                             <div>
@@ -427,7 +406,6 @@
                         </div>
                     </div>
 
-                    <!-- Direct Call & WhatsApp Buttons -->
                     <div class="mt-9 flex flex-wrap gap-3">
                         <a href="tel:+918072381562" class="btn-gold inline-flex items-center gap-2.5 px-6 py-3 rounded-sm text-xs font-bold uppercase tracking-[0.16em]">
                             <i class="fa-solid fa-phone"></i>
@@ -440,7 +418,7 @@
                     </div>
                 </div>
 
-                <!-- Right: Refined Inquiry Form (Sends to WhatsApp) -->
+                <!-- Right: Inquiry Form (Sends to WhatsApp) -->
                 <div class="lg:col-span-7 reveal">
                     <div class="bg-navy/70 border border-gold/25 p-8 sm:p-11">
                         <h3 class="font-serif text-2xl font-semibold text-ivory">Request a Callback</h3>
@@ -448,7 +426,6 @@
                             Share a brief note on your requirement and Visvanathan N will reach out personally via WhatsApp or Call.
                         </p>
 
-                        <!-- Confirmation Message -->
                         <div id="formSuccess" class="hidden mt-6 p-4 border border-gold/50 bg-gold/10 text-ivory text-sm flex items-start gap-3">
                             <i class="fa-solid fa-circle-check text-gold-light text-lg mt-0.5"></i>
                             <div>
@@ -498,7 +475,7 @@
         </div>
     </section>
 
-    <!-- Refined Footer -->
+    <!-- Footer -->
     <footer class="bg-obsidian border-t border-gold/20 text-slate-400 py-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div class="flex items-center gap-3.5">
@@ -512,7 +489,6 @@
             </div>
 
             <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-300">
-                <!-- Phone Link with Icon -->
                 <a href="tel:+918072381562" class="inline-flex items-center gap-2 hover:text-[#E2C78A] transition-colors">
                     <svg class="w-4 h-4 text-[#C8A45D]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
@@ -520,7 +496,6 @@
                     <span>8072381562</span>
                 </a>
 
-                <!-- Email Link with Icon -->
                 <a href="mailto:visu1959@gmail.com" class="inline-flex items-center gap-2 hover:text-[#E2C78A] transition-colors">
                     <svg class="w-4 h-4 text-[#C8A45D]" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
